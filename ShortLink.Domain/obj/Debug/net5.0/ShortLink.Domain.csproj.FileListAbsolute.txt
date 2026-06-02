@@ -1,0 +1,11 @@
+E:\Rec\New-Short-Link\02_ShortLink\ShortLink\ShortLink.Domain\bin\Debug\net5.0\ShortLink.Domain.deps.json
+E:\Rec\New-Short-Link\02_ShortLink\ShortLink\ShortLink.Domain\bin\Debug\net5.0\ShortLink.Domain.dll
+E:\Rec\New-Short-Link\02_ShortLink\ShortLink\ShortLink.Domain\bin\Debug\net5.0\ref\ShortLink.Domain.dll
+E:\Rec\New-Short-Link\02_ShortLink\ShortLink\ShortLink.Domain\bin\Debug\net5.0\ShortLink.Domain.pdb
+E:\Rec\New-Short-Link\02_ShortLink\ShortLink\ShortLink.Domain\obj\Debug\net5.0\ShortLink.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\Rec\New-Short-Link\02_ShortLink\ShortLink\ShortLink.Domain\obj\Debug\net5.0\ShortLink.Domain.AssemblyInfoInputs.cache
+E:\Rec\New-Short-Link\02_ShortLink\ShortLink\ShortLink.Domain\obj\Debug\net5.0\ShortLink.Domain.AssemblyInfo.cs
+E:\Rec\New-Short-Link\02_ShortLink\ShortLink\ShortLink.Domain\obj\Debug\net5.0\ShortLink.Domain.csproj.CoreCompileInputs.cache
+E:\Rec\New-Short-Link\02_ShortLink\ShortLink\ShortLink.Domain\obj\Debug\net5.0\ShortLink.Domain.dll
+E:\Rec\New-Short-Link\02_ShortLink\ShortLink\ShortLink.Domain\obj\Debug\net5.0\ref\ShortLink.Domain.dll
+E:\Rec\New-Short-Link\02_ShortLink\ShortLink\ShortLink.Domain\obj\Debug\net5.0\ShortLink.Domain.pdb

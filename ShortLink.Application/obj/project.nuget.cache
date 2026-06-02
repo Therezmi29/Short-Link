@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "vwCQajWwftE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Application\\ShortLink.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\therezmi\\.nuget\\packages\\uaparser\\3.1.47\\uaparser.3.1.47.nupkg.sha512",
+    "C:\\Users\\therezmi\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\5.0.0\\microsoft.windowsdesktop.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\therezmi\\.nuget\\packages\\microsoft.netcore.app.ref\\5.0.0\\microsoft.netcore.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\therezmi\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\5.0.0\\microsoft.aspnetcore.app.ref.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

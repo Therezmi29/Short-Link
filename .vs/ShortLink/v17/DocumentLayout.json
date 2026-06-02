@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C8AF62D-A353-4A8F-AE1E-2C67F54AAF2B}|ShortLink.Infra.IoC\\ShortLink.Infra.IoC.csproj|c:\\users\\therezmi\\desktop\\c# projects\\15_shortlink_momeni\\shortlink\\shortlink.infra.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C8AF62D-A353-4A8F-AE1E-2C67F54AAF2B}|ShortLink.Infra.IoC\\ShortLink.Infra.IoC.csproj|solutionrelative:shortlink.infra.ioc\\dependencycontainer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{61FBE188-6E7A-4901-8B8C-1BE18E1649AA}|ShortLink.Infra.Data\\ShortLink.Infra.Data.csproj|c:\\users\\therezmi\\desktop\\c# projects\\15_shortlink_momeni\\shortlink\\shortlink.infra.data\\repositories\\linkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{61FBE188-6E7A-4901-8B8C-1BE18E1649AA}|ShortLink.Infra.Data\\ShortLink.Infra.Data.csproj|solutionrelative:shortlink.infra.data\\repositories\\linkrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDDB13C2-ADB3-48D1-BBA0-CA1F7C295C39}|ShortLink.Domain\\ShortLink.Domain.csproj|c:\\users\\therezmi\\desktop\\c# projects\\15_shortlink_momeni\\shortlink\\shortlink.domain\\models\\link\\shorturl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDDB13C2-ADB3-48D1-BBA0-CA1F7C295C39}|ShortLink.Domain\\ShortLink.Domain.csproj|solutionrelative:shortlink.domain\\models\\link\\shorturl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDDB13C2-ADB3-48D1-BBA0-CA1F7C295C39}|ShortLink.Domain\\ShortLink.Domain.csproj|c:\\users\\therezmi\\desktop\\c# projects\\15_shortlink_momeni\\shortlink\\shortlink.domain\\models\\link\\requesturl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDDB13C2-ADB3-48D1-BBA0-CA1F7C295C39}|ShortLink.Domain\\ShortLink.Domain.csproj|solutionrelative:shortlink.domain\\models\\link\\requesturl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDDB13C2-ADB3-48D1-BBA0-CA1F7C295C39}|ShortLink.Domain\\ShortLink.Domain.csproj|c:\\users\\therezmi\\desktop\\c# projects\\15_shortlink_momeni\\shortlink\\shortlink.domain\\models\\link\\os.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDDB13C2-ADB3-48D1-BBA0-CA1F7C295C39}|ShortLink.Domain\\ShortLink.Domain.csproj|solutionrelative:shortlink.domain\\models\\link\\os.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDDB13C2-ADB3-48D1-BBA0-CA1F7C295C39}|ShortLink.Domain\\ShortLink.Domain.csproj|c:\\users\\therezmi\\desktop\\c# projects\\15_shortlink_momeni\\shortlink\\shortlink.domain\\models\\link\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDDB13C2-ADB3-48D1-BBA0-CA1F7C295C39}|ShortLink.Domain\\ShortLink.Domain.csproj|solutionrelative:shortlink.domain\\models\\link\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FDDB13C2-ADB3-48D1-BBA0-CA1F7C295C39}|ShortLink.Domain\\ShortLink.Domain.csproj|c:\\users\\therezmi\\desktop\\c# projects\\15_shortlink_momeni\\shortlink\\shortlink.domain\\models\\link\\brower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FDDB13C2-ADB3-48D1-BBA0-CA1F7C295C39}|ShortLink.Domain\\ShortLink.Domain.csproj|solutionrelative:shortlink.domain\\models\\link\\brower.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A562230E-54A0-467E-B71D-8804300BCEA6}|ShortLink.Application\\ShortLink.Application.csproj|c:\\users\\therezmi\\desktop\\c# projects\\15_shortlink_momeni\\shortlink\\shortlink.application\\services\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A562230E-54A0-467E-B71D-8804300BCEA6}|ShortLink.Application\\ShortLink.Application.csproj|solutionrelative:shortlink.application\\services\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A562230E-54A0-467E-B71D-8804300BCEA6}|ShortLink.Application\\ShortLink.Application.csproj|c:\\users\\therezmi\\desktop\\c# projects\\15_shortlink_momeni\\shortlink\\shortlink.application\\interfaces\\ipasswordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A562230E-54A0-467E-B71D-8804300BCEA6}|ShortLink.Application\\ShortLink.Application.csproj|solutionrelative:shortlink.application\\interfaces\\ipasswordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A562230E-54A0-467E-B71D-8804300BCEA6}|ShortLink.Application\\ShortLink.Application.csproj|c:\\users\\therezmi\\desktop\\c# projects\\15_shortlink_momeni\\shortlink\\shortlink.application\\generetor\\generate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A562230E-54A0-467E-B71D-8804300BCEA6}|ShortLink.Application\\ShortLink.Application.csproj|solutionrelative:shortlink.application\\generetor\\generate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DependencyContainer.cs",
+              "DocumentMoniker": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Infra.IoC\\DependencyContainer.cs",
+              "RelativeDocumentMoniker": "ShortLink.Infra.IoC\\DependencyContainer.cs",
+              "ToolTip": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Infra.IoC\\DependencyContainer.cs",
+              "RelativeToolTip": "ShortLink.Infra.IoC\\DependencyContainer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:09:42.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LinkRepository.cs",
+              "DocumentMoniker": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Infra.Data\\Repositories\\LinkRepository.cs",
+              "RelativeDocumentMoniker": "ShortLink.Infra.Data\\Repositories\\LinkRepository.cs",
+              "ToolTip": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Infra.Data\\Repositories\\LinkRepository.cs",
+              "RelativeToolTip": "ShortLink.Infra.Data\\Repositories\\LinkRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:08:38.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ShortUrl.cs",
+              "DocumentMoniker": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Domain\\Models\\Link\\ShortUrl.cs",
+              "RelativeDocumentMoniker": "ShortLink.Domain\\Models\\Link\\ShortUrl.cs",
+              "ToolTip": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Domain\\Models\\Link\\ShortUrl.cs",
+              "RelativeToolTip": "ShortLink.Domain\\Models\\Link\\ShortUrl.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:08:01.912Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RequestUrl.cs",
+              "DocumentMoniker": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Domain\\Models\\Link\\RequestUrl.cs",
+              "RelativeDocumentMoniker": "ShortLink.Domain\\Models\\Link\\RequestUrl.cs",
+              "ToolTip": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Domain\\Models\\Link\\RequestUrl.cs",
+              "RelativeToolTip": "ShortLink.Domain\\Models\\Link\\RequestUrl.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:07:41.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Os.cs",
+              "DocumentMoniker": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Domain\\Models\\Link\\Os.cs",
+              "RelativeDocumentMoniker": "ShortLink.Domain\\Models\\Link\\Os.cs",
+              "ToolTip": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Domain\\Models\\Link\\Os.cs",
+              "RelativeToolTip": "ShortLink.Domain\\Models\\Link\\Os.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:07:38.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Device.cs",
+              "DocumentMoniker": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Domain\\Models\\Link\\Device.cs",
+              "RelativeDocumentMoniker": "ShortLink.Domain\\Models\\Link\\Device.cs",
+              "ToolTip": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Domain\\Models\\Link\\Device.cs",
+              "RelativeToolTip": "ShortLink.Domain\\Models\\Link\\Device.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:07:33.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Brower.cs",
+              "DocumentMoniker": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Domain\\Models\\Link\\Brower.cs",
+              "RelativeDocumentMoniker": "ShortLink.Domain\\Models\\Link\\Brower.cs",
+              "ToolTip": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Domain\\Models\\Link\\Brower.cs",
+              "RelativeToolTip": "ShortLink.Domain\\Models\\Link\\Brower.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:07:23.87Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Application\\Services\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "ShortLink.Application\\Services\\PasswordHelper.cs",
+              "ToolTip": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Application\\Services\\PasswordHelper.cs",
+              "RelativeToolTip": "ShortLink.Application\\Services\\PasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:06:20.75Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IPasswordHelper.cs",
+              "DocumentMoniker": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Application\\Interfaces\\IPasswordHelper.cs",
+              "RelativeDocumentMoniker": "ShortLink.Application\\Interfaces\\IPasswordHelper.cs",
+              "ToolTip": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Application\\Interfaces\\IPasswordHelper.cs",
+              "RelativeToolTip": "ShortLink.Application\\Interfaces\\IPasswordHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:06:10.91Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Generate.cs",
+              "DocumentMoniker": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Application\\Generetor\\Generate.cs",
+              "RelativeDocumentMoniker": "ShortLink.Application\\Generetor\\Generate.cs",
+              "ToolTip": "C:\\Users\\therezmi\\Desktop\\C# projects\\15_ShortLink_Momeni\\ShortLink\\ShortLink.Application\\Generetor\\Generate.cs",
+              "RelativeToolTip": "ShortLink.Application\\Generetor\\Generate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-23T07:05:38.519Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
